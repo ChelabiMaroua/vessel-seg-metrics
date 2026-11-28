@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segmetrics"
+version = "0.1.0"
+description = "Overlap, surface and topology metrics (Dice, HD95, ASSD, clDice, Betti-0) for vessel segmentation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Maroua Cerine Chelabi"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "scikit-image", "nibabel"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[project.scripts]
+segmetrics = "segmetrics.cli:main"
+
+[tool.setuptools]
+packages = ["segmetrics"]
