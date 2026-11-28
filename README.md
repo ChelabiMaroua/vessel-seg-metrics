@@ -9,8 +9,6 @@
 ![tests](https://img.shields.io/badge/tests-9%20passing-f7a1c4?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-b388eb?style=flat-square)
 
-<img src="figures/why_cldice.png" width="100%"/>
-
 </div>
 
 ## 🌸 Why
